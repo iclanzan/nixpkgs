@@ -110,8 +110,8 @@ stdenv.mkDerivation (finalAttrs: {
     modemmanager
     networkmanager
     phoc
-    polkit,
-    stevia,
+    polkit
+    stevia
     wayland-protocols
   ];
 
