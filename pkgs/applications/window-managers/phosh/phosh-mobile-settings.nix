@@ -32,6 +32,7 @@
   pkg-config,
   polkit,
   stdenv,
+  stevia,
   wayland-protocols,
   wayland-scanner,
   wrapGAppsHook4,
@@ -109,7 +110,8 @@ stdenv.mkDerivation (finalAttrs: {
     modemmanager
     networkmanager
     phoc
-    polkit
+    polkit,
+    stevia,
     wayland-protocols
   ];
 
